@@ -2,7 +2,7 @@
   <a href="https://openqareer.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/openqareer/openqareer/main/assets/banner-dark.png">
-      <img src="https://raw.githubusercontent.com/openqareer/openqareer/main/assets/banner-light.png" alt="openqareer: не ищите работу, выбирайте">
+      <img src="https://raw.githubusercontent.com/openqareer/openqareer/main/assets/banner-light.png" alt="OpenQareer: не ищите работу, выбирайте">
     </picture>
   </a>
 </p>
