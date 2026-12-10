@@ -1,23 +1,27 @@
-<div align="center">
+<p align="center">
+  <a href="https://openqareer.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/openqareer/openqareer/main/assets/banner-dark.png">
+      <img src="https://raw.githubusercontent.com/openqareer/openqareer/main/assets/banner-light.png" alt="openqareer: не ищите работу, выбирайте">
+    </picture>
+  </a>
+</p>
 
-<a href="https://openqareer.com"><img src="https://raw.githubusercontent.com/openqareer/openqareer/main/assets/logo.png" width="64" alt="openqareer"></a>
+<p align="center">
+  <b>ИИ‑сервис выбора работы.</b> Роли по резюме, зарплаты, вакансии с процентом совпадения и отклик под каждую вакансию.<br>
+  <sub>An AI career service: roles from your résumé, salaries, matched vacancies and tailored applications.</sub>
+</p>
 
-### Не ищите работу — выбирайте
-### Don't search for a job. Choose one.
+<p align="center">
+  <a href="https://openqareer.com"><img src="https://img.shields.io/badge/openqareer.com-открыть-0A70E0?style=for-the-badge" alt="Сайт"></a>
+  <a href="https://openqareer.com/tariffs"><img src="https://img.shields.io/badge/Free-навсегда-16A34A?style=for-the-badge" alt="Free навсегда"></a>
+</p>
 
-ИИ‑сервис: по резюме показывает, кем вам работать, сколько там платят и какие вакансии подходят, и готовит резюме и письмо под каждую. Отправляете вы.
-
-[**openqareer.com**](https://openqareer.com) · [Тарифы](https://openqareer.com/tariffs) · [Блог](https://openqareer.com/blog) · [Free‑инструменты](https://openqareer.com/tools/resume)
-
-</div>
-
-| | |
-|---|---|
-| 🎯 **Кем работать** | Роли под ваш опыт и зарплаты по ним |
-| 🔎 **Вакансии** | Один список без дублей, у каждой процент совпадения |
-| 📄 **Отклик** | Резюме и письмо под вакансию из ваших фактов |
-| 🎤 **Собеседование** | Тренировки и разговор о деньгах |
-
-Нет источника, даты и размера выборки — нет цифры. Free навсегда.
-
-📬 support@openqareer.com
+<p align="center">
+  <a href="https://openqareer.com/tools/resume">Конструктор резюме</a> ·
+  <a href="https://openqareer.com/tools/salary-calculator">Калькулятор зарплаты</a> ·
+  <a href="https://openqareer.com/tools/relocation">Переезд</a> ·
+  <a href="https://openqareer.com/tools/interview-questions">Вопросы на собеседовании</a> ·
+  <a href="https://openqareer.com/vacancies">Вакансии</a> ·
+  <a href="https://openqareer.com/blog">Блог</a>
+</p>
